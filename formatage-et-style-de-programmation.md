@@ -1,2 +1,7 @@
 ### Formatage
-Normalement,l'enregistrement des fichiers sources golang déclenche automatiquement le formatage du code dans n'importe quel IDE, ce qui facilite la tache
+Normalement,l'enregistrement des fichiers sources golang déclenche automatiquement le formatage du code dans n'importe quel IDE, ce qui facilite la tache.
+
+### Style de programmation
+Les autres conventions seront prises à partir des documentation :
+* [SOLID Go Design](https://dave.cheney.net/2016/08/20/solid-go-design)
+* [SOLID principles in Golang](http://shabinesh.github.io/golang/2017/03/23/SOLID-principals.html)
