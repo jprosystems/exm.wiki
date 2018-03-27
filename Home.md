@@ -1,5 +1,7 @@
-# Bienvenue sur le wiki du projet eXm, une application de gestion et d'exécution d'examens en ligne.
+## Bienvenue sur le wiki du projet eXm 
+Exam Manager (eXm) est une application de gestion et d'exécution d'examens en ligne.
 Ce projet est réalisé en mode Agile, de février 2018 à juin 2018.
+[Guide du développeur](https://github.com/jprosystems/exm/wiki/guide-du-developpeur)
 
 ## Définition de terminé
 ### Pour chacune des fonctionnalités (ou élément du carnet de produit)
