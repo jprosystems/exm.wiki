@@ -1,9 +1,13 @@
 # Guide du développeur
+## Introduction
+eXm est une application web de Gestion d'Examen qui est en fait un système réparti. Il a été conçu en HTML 5 avec le framework Bootstrap et la librairie Jquerry pour la partie graphique, en Go Lang avec le framework Iris pour la partie API et enfin avec Firebird comme système de Gestion de Base de données.
+
 ## Environnement de développement
 Pour pouvoir développer adéquatement l'application eXm, chaque développeur aura besoin des éléments suivants:
 1. Compte actif sur [GitHub](https://github.com). Il faut demander à l'administrateur du projet d'ajouter votre compte GitHub comme étant l'un des "__Collaborators__", afin d'avoir accès en lecture et en écriture au dépot du projet. 
-1. JE 
-1. SUi
+1. Il faut installer Go Lang sur la machine de développement, vous pouvez les détails dur l'installation de Go Lang [ICI](https://golang.org/doc/install)
+1. Il faut aussi installer le SGBDR Firebird vous trouverez de façon détaillé les information sur l'instalation de Firebird [ICI](https://www.firebirdsql.org/pdfmanual/html/qsg25-installing.html)
+1. Bon nombre des dépendances Bootstrap et Jquerry peuvent être trouvé dans le modèle [AdminBSB 1.0.5](https://github.com/gurayyarar/AdminBSBMaterialDesign), il serait donc important de le garder sous la main.
 
 ## Pour compiler/interpréter l'application
 Insérer ici la procédure avec les références aux outils pour que n'importe qui puisse compiler/interpréter l'application
