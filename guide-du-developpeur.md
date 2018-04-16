@@ -42,3 +42,5 @@ Pour Mac par exemple :
 `exmapi.app -conf '%chemin menant ver le fichier db.json sur votre machine%'`
 
 1. Lancer la page index.html de la partie graphique de l'application
+
+ça y est, vous avex eXm devant vous.
