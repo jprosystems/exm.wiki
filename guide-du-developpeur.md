@@ -29,6 +29,8 @@ Après avoir installer Go Lang, si vous avez suivi toutes les étapes et fait le
 Copier le folder eXmapi qui est dans le projet sur Github dans ce répertoire qui se trouve sur la machine de développement. Il est composé d'un ensemble de package tels model, dao et service écrit en Go lang, pour les compiler vous devez naviguer vers le répertoire eXmapi/main à partir d'une invite de commande tel que DOS puis saisir la commande :
  `go build exmapi.go`
 
+###La base de données
+La structure de base de la base de données se trouve dans le répertoire > db qui est dans le projet sur Github. Le SGBD choisit facilite la portabilité, vous n'avez donc qu'à copier le fichier > EXM.FDB, qui est en fait la base de données et le mettre dans n'importe quel répertoire de la machine de développement, et c'est finit votre base est installée.
 
 ## Pour Lancer/Tester l'application
 Pour Lancer/Tester l'application exécuter les étapes ci-dessous
