@@ -36,7 +36,6 @@ La structure de base de la base de données se trouve dans le répertoire > db q
 Pour Lancer/Tester l'application exécuter les étapes ci-dessous
 
 1. Modifier les informations de connexion à la base de données qui se trouve dans le fichier : eXmapi\ressource\serveur\db.json
-NB: Une structure de base du fichier de base de données se trouvent dans le répertoire db dans le projet sur Github.
 1. Naviguer vers le répertoire eXmapi/main à partir d'une invite de commande tel que DOS puis saisir la commande :
 Pour windows par exemple :
  `exmapi.exe -conf '%chemin menant ver le fichier db.json sur votre machine%'`
