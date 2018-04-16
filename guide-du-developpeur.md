@@ -17,6 +17,7 @@ Pour pouvoir développer adéquatement l'application eXm, chaque développeur au
 
 ## Pour compiler/interpréter l'application
 Pour compiler/interpréter l'application exécuter les étapes ci-dessous
+
 Tout d'abord vous devez télécharger le projet sur Github dans [le dépot du projet](https://github.com/jprosystems/exm). 
 
 ### La partie Graphique
