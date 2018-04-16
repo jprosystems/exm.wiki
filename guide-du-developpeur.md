@@ -8,7 +8,7 @@ Pour pouvoir développer adéquatement l'application eXm, chaque développeur au
 
 1. Compte actif sur [GitHub](https://github.com). Il faut demander à l'administrateur du projet d'ajouter votre compte GitHub comme étant l'un des "__Collaborators__", afin d'avoir accès en lecture et en écriture au dépot du projet. 
 1. Télécharger et installer Sublime Text 3, c'est l'éditeur qui est utilisé pour le Go Lang, vous pouvez le trouver sur son [site officiel](https://www.sublimetext.com/3).
-1. Il faut installer Go Lang sur la machine de développement, vous pouvez les détails dur l'installation de Go Lang [ICI](https://golang.org/doc/install)
+1. Il faut installer Go Lang sur la machine de développement, vous pouvez les détails sur l'installation de Go Lang [ICI](https://golang.org/doc/install)
 1. Télécharger et Copier (Dans Sublime Text le menu Preferences > Browse Packages) le package Go Sublime qui permettra de Compiler et de tester Go sur Sublime Text facilement, vous le [trouverez sur Github](https://github.com/DisposaBoy/GoSublime)
 1. Il faut aussi installer le SGBDR Firebird vous trouverez de façon détaillé les information sur l'instalation de Firebird [ICI](https://www.firebirdsql.org/pdfmanual/html/qsg25-installing.html)
 1. Télécharger et installer le Client Graphique Flame Robin de Firebird pour une manipulation plus ergonoique du SGBD, vous pouvez [le trouver ICI](http://www.flamerobin.org/).
@@ -29,7 +29,7 @@ Après avoir installer Go Lang, si vous avez suivi toutes les étapes et fait le
 Copier le folder eXmapi qui est dans le projet sur Github dans ce répertoire qui se trouve sur la machine de développement. Il est composé d'un ensemble de package tels model, dao et service écrit en Go lang, pour les compiler vous devez naviguer vers le répertoire eXmapi/main à partir d'une invite de commande tel que DOS puis saisir la commande :
  `go build exmapi.go`
 
-###La base de données
+### La base de données
 La structure de base de la base de données se trouve dans le répertoire > db qui est dans le projet sur Github. Le SGBD choisit facilite la portabilité, vous n'avez donc qu'à copier le fichier > EXM.FDB, qui est en fait la base de données et le mettre dans n'importe quel répertoire de la machine de développement, et c'est finit votre base est installée.
 
 ## Pour Lancer/Tester l'application
