@@ -32,8 +32,8 @@ Copier le folder eXmapi qui est dans le projet sur Github dans ce répertoire qu
 ### La base de données
 La structure de base de la base de données se trouve dans le répertoire > db qui est dans le projet sur Github. Le SGBD choisit facilite la portabilité, vous n'avez donc qu'à copier le fichier > EXM.FDB, qui est en fait la base de données et le mettre dans n'importe quel répertoire de la machine de développement, et c'est finit votre base est installée.
 
-## Pour Lancer/Tester l'application
-Pour Lancer/Tester l'application exécuter les étapes ci-dessous
+## Pour Lancer/Tester l'application 
+Pour Lancer/Tester vous devez Comprendre l'Architecture de l'application, pour ce faire exécuter les étapes ci-dessous
 
 1. Modifier les informations de connexion à la base de données qui se trouve dans le fichier : eXmapi\ressource\serveur\db.json
 1. Naviguer vers le répertoire eXmapi/main à partir d'une invite de commande tel que DOS puis saisir la commande :
